@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📄 My Applications</h1>
+
+    <input type="text" id="company" placeholder="Company name">
+    <input type="text" id="position" placeholder="Position">
+
+    <select id="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+    <button onclick="addApplication()">Add</button>
+
+    <ul id="list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

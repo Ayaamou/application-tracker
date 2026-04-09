@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Input + Select */
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+/* Each item */
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 12px;
+    width: 350px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Text */
+li span {
+    font-size: 14px;
+}
+
+/* Delete button */
+li button {
+    background-color: #e74c3c;
+}
+
+li button:hover {
+    background-color: #c0392b;
+}
